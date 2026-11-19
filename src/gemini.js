@@ -546,16 +546,38 @@ export async function generateTts(text, { signal } = {}) {
   }
 
   const binary = atob(inlineData.data);
-  const pcmData = new Uint8Array(binary.length);
+  const bytes = new Uint8Array(binary.length);
   for (let i = 0; i < binary.length; i++) {
-    pcmData[i] = binary.charCodeAt(i);
+    bytes[i] = binary.charCodeAt(i);
   }
 
-  // Gemini TTS returns raw PCM 24kHz 16-bit LE mono — wrap in WAV header
-  const sampleRate = 24000;
-  const numChannels = 1;
+  const { blob, durationMs } = ttsAudioToWav(bytes, inlineData.mimeType || '');
+
+  return {
+    blob,
+    mimeType: 'audio/wav',
+    durationMs,
+    model: GEMINI_TTS_MODEL,
+    voice: GEMINI_TTS_VOICE,
+  };
+}
+
+// Gemini 3.8+ TTS returns a complete WAV file (with a trailing C2PA metadata chunk),
+// while earlier models return headerless 16-bit mono PCM (audio/l16; rate=24000)
+// that needs a WAV header. Wrapping a WAV file in another header plays its
+// metadata as static.
+function ttsAudioToWav(bytes, mimeType) {
+  const isWav = /audio\/(x-)?wav/i.test(mimeType) || readAscii(bytes, 0, 4) === 'RIFF';
+  if (isWav) {
+    return { blob: new Blob([bytes], { type: 'audio/wav' }), durationMs: wavDurationMs(bytes) };
+  }
+  if (!/audio\/l16/i.test(mimeType)) {
+    throw new Error(`Unsupported TTS audio format: ${mimeType || 'unknown'}`);
+  }
+
+  const sampleRate = Number(mimeType.match(/rate=(\d+)/)?.[1]) || 24000;
+  const numChannels = Number(mimeType.match(/channels=(\d+)/)?.[1]) || 1;
   const bitsPerSample = 16;
-  const byteRate = sampleRate * numChannels * (bitsPerSample / 8);
   const blockAlign = numChannels * (bitsPerSample / 8);
   const wavHeader = new ArrayBuffer(44);
   const view = new DataView(wavHeader);
@@ -567,27 +589,39 @@ export async function generateTts(text, { signal } = {}) {
   };
 
   writeString(0, 'RIFF');
-  view.setUint32(4, 36 + pcmData.length, true);
+  view.setUint32(4, 36 + bytes.length, true);
   writeString(8, 'WAVE');
   writeString(12, 'fmt ');
   view.setUint32(16, 16, true);
   view.setUint16(20, 1, true); // PCM
   view.setUint16(22, numChannels, true);
   view.setUint32(24, sampleRate, true);
-  view.setUint32(28, byteRate, true);
+  view.setUint32(28, sampleRate * blockAlign, true);
   view.setUint16(32, blockAlign, true);
   view.setUint16(34, bitsPerSample, true);
   writeString(36, 'data');
-  view.setUint32(40, pcmData.length, true);
-
-  const blob = new Blob([wavHeader, pcmData], { type: 'audio/wav' });
-  const durationMs = Math.round((pcmData.length / blockAlign / sampleRate) * 1000);
+  view.setUint32(40, bytes.length, true);
 
   return {
-    blob,
-    mimeType: 'audio/wav',
-    durationMs,
-    model: GEMINI_TTS_MODEL,
-    voice: GEMINI_TTS_VOICE,
+    blob: new Blob([wavHeader, bytes], { type: 'audio/wav' }),
+    durationMs: Math.round((bytes.length / blockAlign / sampleRate) * 1000),
   };
+}
+
+function readAscii(bytes, start, length) {
+  return String.fromCharCode(...bytes.subarray(start, start + length));
+}
+
+function wavDurationMs(bytes) {
+  const view = new DataView(bytes.buffer, bytes.byteOffset, bytes.byteLength);
+  let byteRate = null;
+  let dataSize = null;
+  for (let offset = 12; offset + 8 <= bytes.length;) {
+    const id = readAscii(bytes, offset, 4);
+    const size = view.getUint32(offset + 4, true);
+    if (id === 'fmt ') byteRate = view.getUint32(offset + 16, true);
+    if (id === 'data') dataSize = size;
+    offset += 8 + size + (size % 2);
+  }
+  return byteRate && dataSize != null ? Math.round((dataSize / byteRate) * 1000) : null;
 }
