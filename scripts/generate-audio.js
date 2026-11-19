@@ -23,7 +23,7 @@ const VOICE = 'Zephyr';
 // Bump PROMPT_VERSION when the prompt or model changes (clips are regenerated) and
 // PROCESS_VERSION when post-processing changes (kept raw takes are reprocessed)
 const PROMPT_VERSION = 5;
-const PROCESS_VERSION = 2;
+const PROCESS_VERSION = 3;
 const CONCURRENCY = 4;
 const MAX_ATTEMPTS = 4;
 
@@ -34,6 +34,8 @@ const MAX_ATTEMPTS = 4;
 const RATE_RANGE = { word: [1.9, 2.6], sentence: [2.0, 2.6] };
 // Single syllables are mostly vowel length, so they get a duration range in seconds instead
 const SINGLE_SYLLABLE_RANGE = [0.55, 0.9];
+// Neutral-tone particles said alone (吗, 吧, 个) are naturally short and shouldn't be drawn out
+const NEUTRAL_SYLLABLE_RANGE = [0.2, 0.9];
 // Time-stretching beyond about 10% is audible as smearing
 const MAX_STRETCH = 0.1;
 // Extra time allowed per pause inside the text (commas, sentence breaks, pattern gaps)
@@ -68,9 +70,11 @@ function audioFileKey(pinyin) {
     .replace(/[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü]/g, ch => TONE_MAP[ch]);
 }
 
-// Pattern words like 又……又…… become 又，又 so the gaps are a short comma pause
+// Pattern words like 又……又…… become 又，又 so the gaps are a short comma pause.
+// Parenthesized alternates like 哪里 (哪儿) are dropped, as the pinyin covers only the first.
 function speakableText(text) {
   return firstVariant(text)
+    .replace(/\s*[(（][^)）]*[)）]\s*/g, '')
     .replace(/[…]+/g, '，')
     .replace(/^[，\s]+|[，\s]+$/g, '')
     .replace(/，+/g, '，');
@@ -240,7 +244,9 @@ function trimTake({ data, mimeType }, outFile) {
 
 // Shortest and longest acceptable speech duration for the item
 function durationRange(item) {
-  if (item.syllables <= 1) return SINGLE_SYLLABLE_RANGE;
+  if (item.syllables <= 1) {
+    return /[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]/.test(item.speakPinyin) ? SINGLE_SYLLABLE_RANGE : NEUTRAL_SYLLABLE_RANGE;
+  }
   const [slowest, fastest] = RATE_RANGE[item.kind];
   const pauses = item.pauses * PAUSE_SECONDS;
   return [item.syllables / fastest + pauses, item.syllables / slowest + pauses];
@@ -257,8 +263,13 @@ function tempoToRange(item, speech) {
 
 // Integrated loudness in LUFS. Only loudnorm's measurement is used: applying it is
 // unreliable on clips shorter than its 3s window, so gain is set with volume instead.
+// Integrated loudness is measured over 400ms blocks, so clips shorter than that read
+// as -inf; looping the input for the measurement gives the same loudness, measurably.
+const MIN_MEASURE_SECONDS = 1;
+
 function measureLoudness(file, filterPrefix = '') {
-  const stderr = runFfmpeg(['-i', file, '-af', `${filterPrefix}loudnorm=print_format=json`, '-f', 'null', '-']);
+  const loops = Math.max(0, Math.ceil(MIN_MEASURE_SECONDS / duration(file)) - 1);
+  const stderr = runFfmpeg(['-stream_loop', String(loops), '-i', file, '-af', `${filterPrefix}loudnorm=print_format=json`, '-f', 'null', '-']);
   return Number(JSON.parse(stderr.slice(stderr.lastIndexOf('{'), stderr.lastIndexOf('}') + 1)).input_i);
 }
 
@@ -324,7 +335,7 @@ async function buildItem(item, outDir, existing, { force, model }) {
   const rawFile = path.join(outDir, 'raw', `${item.key}.wav`);
   const needsTake = force || !existing || existing.promptVersion !== PROMPT_VERSION
     || existing.model !== model || (existing.promptStyle || 'inline') !== promptStyle(model)
-    || !fs.existsSync(rawFile);
+    || existing.text !== item.text || !fs.existsSync(rawFile);
   const take = needsTake ? await generateTake(item, rawFile, model) : existing;
   const processed = processTake(rawFile, path.join(outDir, `${item.key}.mp3`), item, take.rawSpeechSeconds);
   return {
@@ -380,7 +391,7 @@ async function main() {
   fs.mkdirSync(path.join(opts.out, 'raw'), { recursive: true });
   const queue = [...selected.values()].filter(item => {
     const m = meta[item.key];
-    return opts.force || !m || m.promptVersion !== PROMPT_VERSION || m.model !== opts.model
+    return opts.force || !m || m.promptVersion !== PROMPT_VERSION || m.model !== opts.model || m.text !== item.text
       || (m.promptStyle || 'inline') !== promptStyle(opts.model) || m.processVersion !== PROCESS_VERSION
       || !fs.existsSync(path.join(opts.out, `${item.key}.mp3`));
   });

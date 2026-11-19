@@ -552,8 +552,8 @@
   "audio_clips": [
     {
       "mimeType": "audio/mpeg",
-      "durationMs": 1851,
-      "model": "gemini-2.5-pro-preview-tts",
+      "durationMs": 1392,
+      "model": "gemini-3.8-flash-tts",
       "voice": "Zephyr",
       "text": "jīntiān",
       "url": "collections/audio/ji1ntia1n.mp3"
@@ -561,320 +561,304 @@
     {
       "text": "zhù",
       "mimeType": "audio/mpeg",
-      "durationMs": 1571,
-      "model": "gemini-2.5-pro-preview-tts",
+      "durationMs": 1032,
+      "model": "gemini-3.8-flash-tts",
       "voice": "Zephyr",
       "url": "collections/audio/zhu4.mp3"
     },
     {
       "text": "shēngrì",
       "mimeType": "audio/mpeg",
-      "durationMs": 2011,
-      "model": "gemini-2.5-pro-preview-tts",
+      "durationMs": 1368,
+      "model": "gemini-3.8-flash-tts",
       "voice": "Zephyr",
       "url": "collections/audio/she1ngri4.mp3"
     },
     {
       "text": "kuàilè",
       "mimeType": "audio/mpeg",
-      "durationMs": 1640,
-      "model": "gemini-3.1-flash-tts-preview",
+      "durationMs": 1296,
+      "model": "gemini-3.8-flash-tts",
       "voice": "Zephyr",
       "url": "collections/audio/kua4ile4.mp3"
     },
     {
       "text": "dàgē",
       "mimeType": "audio/mpeg",
-      "durationMs": 1571,
-      "model": "gemini-2.5-pro-preview-tts",
+      "durationMs": 1296,
+      "model": "gemini-3.8-flash-tts",
       "voice": "Zephyr",
       "url": "collections/audio/da4ge1.mp3"
     },
     {
       "text": "míngtiān",
       "mimeType": "audio/mpeg",
-      "durationMs": 1851,
-      "model": "gemini-2.5-pro-preview-tts",
+      "durationMs": 1392,
+      "model": "gemini-3.8-flash-tts",
       "voice": "Zephyr",
       "url": "collections/audio/mi2ngtia1n.mp3"
     },
     {
       "text": "yuè",
       "mimeType": "audio/mpeg",
-      "durationMs": 1091,
-      "model": "gemini-2.5-pro-preview-tts",
+      "durationMs": 1056,
+      "model": "gemini-3.8-flash-tts",
       "voice": "Zephyr",
       "url": "collections/audio/yue4.mp3"
     },
     {
       "text": "hào",
       "mimeType": "audio/mpeg",
-      "durationMs": 1491,
-      "model": "gemini-2.5-pro-preview-tts",
+      "durationMs": 1008,
+      "model": "gemini-3.8-flash-tts",
       "voice": "Zephyr",
       "url": "collections/audio/ha4o.mp3"
     },
     {
       "text": "òu",
       "mimeType": "audio/mpeg",
-      "durationMs": 1851,
-      "model": "gemini-2.5-pro-preview-tts",
+      "durationMs": 1080,
+      "model": "gemini-3.8-flash-tts",
       "voice": "Zephyr",
       "url": "collections/audio/o4u.mp3"
     },
     {
       "text": "suì",
       "mimeType": "audio/mpeg",
-      "durationMs": 1731,
-      "model": "gemini-2.5-pro-preview-tts",
+      "durationMs": 1080,
+      "model": "gemini-3.8-flash-tts",
       "voice": "Zephyr",
       "url": "collections/audio/sui4.mp3"
     },
     {
       "text": "yào",
       "mimeType": "audio/mpeg",
-      "durationMs": 1171,
-      "model": "gemini-2.5-pro-preview-tts",
+      "durationMs": 984,
+      "model": "gemini-3.8-flash-tts",
       "voice": "Zephyr",
       "url": "collections/audio/ya4o.mp3"
     },
     {
       "text": "lǐwù",
       "mimeType": "audio/mpeg",
-      "durationMs": 1891,
-      "model": "gemini-2.5-pro-preview-tts",
+      "durationMs": 1224,
+      "model": "gemini-3.8-flash-tts",
       "voice": "Zephyr",
       "url": "collections/audio/li3wu4.mp3"
     },
     {
       "text": "shuāng",
       "mimeType": "audio/mpeg",
-      "durationMs": 1611,
-      "model": "gemini-2.5-pro-preview-tts",
+      "durationMs": 1152,
+      "model": "gemini-3.8-flash-tts",
       "voice": "Zephyr",
       "url": "collections/audio/shua1ng.mp3"
     },
     {
       "text": "yùndòngxié",
       "mimeType": "audio/mpeg",
-      "durationMs": 2891,
-      "model": "gemini-2.5-pro-preview-tts",
+      "durationMs": 1752,
+      "model": "gemini-3.8-flash-tts",
       "voice": "Zephyr",
       "url": "collections/audio/yu4ndo4ngxie2.mp3"
     },
     {
       "text": "mǎi",
       "mimeType": "audio/mpeg",
-      "durationMs": 1240,
-      "model": "gemini-3.1-flash-tts-preview",
+      "durationMs": 1200,
+      "model": "gemini-3.8-flash-tts",
       "voice": "Zephyr",
       "url": "collections/audio/ma3i.mp3"
     },
     {
       "text": "qǐng",
       "mimeType": "audio/mpeg",
-      "durationMs": 1491,
-      "model": "gemini-2.5-pro-preview-tts",
+      "durationMs": 1296,
+      "model": "gemini-3.8-flash-tts",
       "voice": "Zephyr",
       "url": "collections/audio/qi3ng.mp3"
     },
     {
       "text": "chī",
       "mimeType": "audio/mpeg",
-      "durationMs": 1331,
-      "model": "gemini-2.5-pro-preview-tts",
+      "durationMs": 1152,
+      "model": "gemini-3.8-flash-tts",
       "voice": "Zephyr",
       "url": "collections/audio/chi1.mp3"
     },
     {
       "text": "dàcān",
       "mimeType": "audio/mpeg",
-      "durationMs": 1611,
-      "model": "gemini-2.5-pro-preview-tts",
+      "durationMs": 1368,
+      "model": "gemini-3.8-flash-tts",
       "voice": "Zephyr",
       "url": "collections/audio/da4ca1n.mp3"
     },
     {
       "text": "shìa",
       "mimeType": "audio/mpeg",
-      "durationMs": 1531,
-      "model": "gemini-2.5-pro-preview-tts",
+      "durationMs": 1224,
+      "model": "gemini-3.8-flash-tts",
       "voice": "Zephyr",
       "url": "collections/audio/shi4a.mp3"
     },
     {
       "text": "kěyǐma",
       "mimeType": "audio/mpeg",
-      "durationMs": 1611,
-      "model": "gemini-2.5-pro-preview-tts",
+      "durationMs": 1560,
+      "model": "gemini-3.8-flash-tts",
       "voice": "Zephyr",
       "url": "collections/audio/ke3yi3ma.mp3"
     },
     {
       "text": "hǎobùhǎo",
       "mimeType": "audio/mpeg",
-      "durationMs": 2771,
-      "model": "gemini-2.5-pro-preview-tts",
+      "durationMs": 1800,
+      "model": "gemini-3.8-flash-tts",
       "voice": "Zephyr",
       "url": "collections/audio/ha3obu4ha3o.mp3"
     },
     {
       "text": "méiwèntí",
       "mimeType": "audio/mpeg",
-      "durationMs": 2611,
-      "model": "gemini-2.5-pro-preview-tts",
+      "durationMs": 1728,
+      "model": "gemini-3.8-flash-tts",
       "voice": "Zephyr",
       "url": "collections/audio/me2iwe4nti2.mp3"
     },
     {
       "text": "jīnnián",
       "mimeType": "audio/mpeg",
-      "durationMs": 2451,
-      "model": "gemini-2.5-pro-preview-tts",
+      "durationMs": 1464,
+      "model": "gemini-3.8-flash-tts",
       "voice": "Zephyr",
       "url": "collections/audio/ji1nnia2n.mp3"
     },
     {
       "text": "sòng",
       "mimeType": "audio/mpeg",
-      "durationMs": 1531,
-      "model": "gemini-2.5-pro-preview-tts",
+      "durationMs": 1104,
+      "model": "gemini-3.8-flash-tts",
       "voice": "Zephyr",
       "url": "collections/audio/so4ng.mp3"
     },
     {
       "text": "rì",
       "mimeType": "audio/mpeg",
-      "durationMs": 1611,
-      "model": "gemini-2.5-pro-preview-tts",
+      "durationMs": 1008,
+      "model": "gemini-3.8-flash-tts",
       "voice": "Zephyr",
       "url": "collections/audio/ri4.mp3"
     },
     {
       "text": "yīyuè",
       "mimeType": "audio/mpeg",
-      "durationMs": 1771,
-      "model": "gemini-2.5-pro-preview-tts",
+      "durationMs": 1224,
+      "model": "gemini-3.8-flash-tts",
       "voice": "Zephyr",
       "url": "collections/audio/yi1yue4.mp3"
     },
     {
       "text": "èryuè",
       "mimeType": "audio/mpeg",
-      "durationMs": 2811,
-      "model": "gemini-2.5-pro-preview-tts",
+      "durationMs": 1320,
+      "model": "gemini-3.8-flash-tts",
       "voice": "Zephyr",
       "url": "collections/audio/e4ryue4.mp3"
     },
     {
       "text": "sānyuè",
       "mimeType": "audio/mpeg",
-      "durationMs": 1800,
-      "model": "gemini-3.1-flash-tts-preview",
+      "durationMs": 1392,
+      "model": "gemini-3.8-flash-tts",
       "voice": "Zephyr",
       "url": "collections/audio/sa1nyue4.mp3"
     },
     {
       "text": "sìyuè",
       "mimeType": "audio/mpeg",
-      "durationMs": 1680,
-      "model": "gemini-3.1-flash-tts-preview",
+      "durationMs": 1464,
+      "model": "gemini-3.8-flash-tts",
       "voice": "Zephyr",
       "url": "collections/audio/si4yue4.mp3"
     },
     {
       "text": "wǔyuè",
       "mimeType": "audio/mpeg",
-      "durationMs": 1811,
-      "model": "gemini-2.5-pro-preview-tts",
+      "durationMs": 1320,
+      "model": "gemini-3.8-flash-tts",
       "voice": "Zephyr",
       "url": "collections/audio/wu3yue4.mp3"
     },
     {
       "text": "liùyuè",
       "mimeType": "audio/mpeg",
-      "durationMs": 1840,
-      "model": "gemini-3.1-flash-tts-preview",
+      "durationMs": 1320,
+      "model": "gemini-3.8-flash-tts",
       "voice": "Zephyr",
       "url": "collections/audio/liu4yue4.mp3"
     },
     {
       "text": "qīyuè",
       "mimeType": "audio/mpeg",
-      "durationMs": 1851,
-      "model": "gemini-2.5-pro-preview-tts",
+      "durationMs": 1416,
+      "model": "gemini-3.8-flash-tts",
       "voice": "Zephyr",
       "url": "collections/audio/qi1yue4.mp3"
     },
     {
       "text": "bāyuè",
       "mimeType": "audio/mpeg",
-      "durationMs": 1720,
-      "model": "gemini-3.1-flash-tts-preview",
+      "durationMs": 1248,
+      "model": "gemini-3.8-flash-tts",
       "voice": "Zephyr",
       "url": "collections/audio/ba1yue4.mp3"
     },
     {
       "text": "jiǔyuè",
       "mimeType": "audio/mpeg",
-      "durationMs": 1451,
-      "model": "gemini-2.5-pro-preview-tts",
+      "durationMs": 1296,
+      "model": "gemini-3.8-flash-tts",
       "voice": "Zephyr",
       "url": "collections/audio/jiu3yue4.mp3"
     },
     {
       "text": "shíyuè",
       "mimeType": "audio/mpeg",
-      "durationMs": 1880,
-      "model": "gemini-3.1-flash-tts-preview",
+      "durationMs": 1512,
+      "model": "gemini-3.8-flash-tts",
       "voice": "Zephyr",
       "url": "collections/audio/shi2yue4.mp3"
     },
     {
       "text": "shíyīyuè",
       "mimeType": "audio/mpeg",
-      "durationMs": 2080,
-      "model": "gemini-3.1-flash-tts-preview",
+      "durationMs": 1752,
+      "model": "gemini-3.8-flash-tts",
       "voice": "Zephyr",
       "url": "collections/audio/shi2yi1yue4.mp3"
     },
     {
       "text": "shíèryuè",
       "mimeType": "audio/mpeg",
-      "durationMs": 2280,
-      "model": "gemini-3.1-flash-tts-preview",
+      "durationMs": 1632,
+      "model": "gemini-3.8-flash-tts",
       "voice": "Zephyr",
       "url": "collections/audio/shi2e4ryue4.mp3"
     },
     {
-      "text": "jīntiānshìwǒdàgēdeshēngrìwǒxiǎngzhùtāshēngrìkuàilè",
-      "mimeType": "audio/mpeg",
-      "durationMs": 7760,
-      "model": "gemini-3.1-flash-tts-preview",
-      "voice": "Zephyr",
-      "url": "collections/audio/ji1ntia1nshi4wo3da4ge1deshe1ngri4wo3xia3ngzhu4ta1she1ngri4kua4ile4.mp3"
-    },
-    {
       "text": "míngtiānshìshíyuèwǔhàowǒyàogěipéngyoumǎigèlǐwù",
       "mimeType": "audio/mpeg",
-      "durationMs": 7800,
-      "model": "gemini-3.1-flash-tts-preview",
+      "durationMs": 7608,
+      "model": "gemini-3.8-flash-tts",
       "voice": "Zephyr",
       "url": "collections/audio/mi2ngtia1nshi4shi2yue4wu3ha4owo3ya4oge3ipe2ngyouma3ige4li3wu4.mp3"
     },
     {
-      "text": "jīnniánwǒgěizìjǐmǎileyìshuāngyùndòngxiékěyǐma",
-      "mimeType": "audio/mpeg",
-      "durationMs": 5920,
-      "model": "gemini-3.1-flash-tts-preview",
-      "voice": "Zephyr",
-      "url": "collections/audio/ji1nnia2nwo3ge3izi4ji3ma3ileyi4shua1ngyu4ndo4ngxie2ke3yi3ma.mp3"
-    },
-    {
       "text": "méiwèntímíngtiānwǒqǐngnǐchīdàcān",
       "mimeType": "audio/mpeg",
-      "durationMs": 4840,
-      "model": "gemini-3.1-flash-tts-preview",
+      "durationMs": 5112,
+      "model": "gemini-3.8-flash-tts",
       "voice": "Zephyr",
       "url": "collections/audio/me2iwe4nti2mi2ngtia1nwo3qi3ngni3chi1da4ca1n.mp3"
     },
@@ -882,177 +866,161 @@
       "text": "òutādeshēngrìshìjiǔyuèshíèrhàoma",
       "mimeType": "audio/mpeg",
       "durationMs": 5760,
-      "model": "gemini-3.1-flash-tts-preview",
+      "model": "gemini-3.8-flash-tts",
       "voice": "Zephyr",
       "url": "collections/audio/o4uta1deshe1ngri4shi4jiu3yue4shi2e4rha4oma.mp3"
     },
     {
       "text": "shìatājīnniánèrshísuìle",
       "mimeType": "audio/mpeg",
-      "durationMs": 4120,
-      "model": "gemini-3.1-flash-tts-preview",
+      "durationMs": 4224,
+      "model": "gemini-3.8-flash-tts",
       "voice": "Zephyr",
       "url": "collections/audio/shi4ata1ji1nnia2ne4rshi2sui4le.mp3"
     },
     {
-      "text": "shíèryuèèrshíwǔrìshìyígèjiérìma",
-      "mimeType": "audio/mpeg",
-      "durationMs": 5280,
-      "model": "gemini-3.1-flash-tts-preview",
-      "voice": "Zephyr",
-      "url": "collections/audio/shi2e4ryue4e4rshi2wu3ri4shi4yi2ge4jie2ri4ma.mp3"
-    },
-    {
       "text": "wǒyàosòngwǒdàgēyígèshēngrìlǐwù",
       "mimeType": "audio/mpeg",
-      "durationMs": 10320,
-      "model": "gemini-3.1-flash-tts-preview",
+      "durationMs": 5496,
+      "model": "gemini-3.8-flash-tts",
       "voice": "Zephyr",
       "url": "collections/audio/wo3ya4oso4ngwo3da4ge1yi2ge4she1ngri4li3wu4.mp3"
     },
     {
-      "text": "jīntiānwǒmenjìhuàchīyídùndàcānláiqìngzhùtādeshēngrì",
-      "mimeType": "audio/mpeg",
-      "durationMs": 6600,
-      "model": "gemini-3.1-flash-tts-preview",
-      "voice": "Zephyr",
-      "url": "collections/audio/ji1ntia1nwo3menji4hua4chi1yi2du4nda4ca1nla2iqi4ngzhu4ta1deshe1ngri4.mp3"
-    },
-    {
       "text": "wǒmensòngtāyìshuāngyùndòngxiéhǎobùhǎo",
       "mimeType": "audio/mpeg",
-      "durationMs": 4960,
-      "model": "gemini-3.1-flash-tts-preview",
+      "durationMs": 5952,
+      "model": "gemini-3.8-flash-tts",
       "voice": "Zephyr",
       "url": "collections/audio/wo3menso4ngta1yi4shua1ngyu4ndo4ngxie2ha3obu4ha3o.mp3"
     },
     {
-      "text": "jīntiānshìwǒgēgedeshēngrì",
-      "mimeType": "audio/mpeg",
-      "durationMs": 4800,
-      "model": "gemini-3.1-flash-tts-preview",
-      "voice": "Zephyr",
-      "url": "collections/audio/ji1ntia1nshi4wo3ge1gedeshe1ngri4.mp3"
-    },
-    {
       "text": "zhùnǐshēngrìkuàilè",
       "mimeType": "audio/mpeg",
-      "durationMs": 3720,
-      "model": "gemini-3.1-flash-tts-preview",
+      "durationMs": 2880,
+      "model": "gemini-3.8-flash-tts",
       "voice": "Zephyr",
       "url": "collections/audio/zhu4ni3she1ngri4kua4ile4.mp3"
     },
     {
-      "text": "tājīnniányàomǎiyìshuāngyùndòngxié",
-      "mimeType": "audio/mpeg",
-      "durationMs": 6120,
-      "model": "gemini-3.1-flash-tts-preview",
-      "voice": "Zephyr",
-      "url": "collections/audio/ta1ji1nnia2nya4oma3iyi4shua1ngyu4ndo4ngxie2.mp3"
-    },
-    {
-      "text": "nǐxiǎngsòngshénmelǐwùgěitāne",
-      "mimeType": "audio/mpeg",
-      "durationMs": 4240,
-      "model": "gemini-3.1-flash-tts-preview",
-      "voice": "Zephyr",
-      "url": "collections/audio/ni3xia3ngso4ngshe2nmeli3wu4ge3ita1ne.mp3"
-    },
-    {
-      "text": "shéideshēngrìshìshíèryuèbāhào",
-      "mimeType": "audio/mpeg",
-      "durationMs": 4800,
-      "model": "gemini-3.1-flash-tts-preview",
-      "voice": "Zephyr",
-      "url": "collections/audio/she2ideshe1ngri4shi4shi2e4ryue4ba1ha4o.mp3"
-    },
-    {
-      "text": "wǒqǐngnǐchīdàcānhǎobùhǎo",
-      "mimeType": "audio/mpeg",
-      "durationMs": 5080,
-      "model": "gemini-3.1-flash-tts-preview",
-      "voice": "Zephyr",
-      "url": "collections/audio/wo3qi3ngni3chi1da4ca1nha3obu4ha3o.mp3"
-    },
-    {
-      "text": "nàgeháizijīnniánliùsuì",
-      "mimeType": "audio/mpeg",
-      "durationMs": 4320,
-      "model": "gemini-3.1-flash-tts-preview",
-      "voice": "Zephyr",
-      "url": "collections/audio/na4geha2iziji1nnia2nliu4sui4.mp3"
-    },
-    {
-      "text": "míngtiānwǒdàgēláiwǒjiāchīdàcān",
-      "mimeType": "audio/mpeg",
-      "durationMs": 5880,
-      "model": "gemini-3.1-flash-tts-preview",
-      "voice": "Zephyr",
-      "url": "collections/audio/mi2ngtia1nwo3da4ge1la2iwo3jia1chi1da4ca1n.mp3"
-    },
-    {
       "text": "shíèryuèèrshíwǔrìshìnǐdeshēngrìma",
       "mimeType": "audio/mpeg",
-      "durationMs": 5240,
-      "model": "gemini-3.1-flash-tts-preview",
+      "durationMs": 5472,
+      "model": "gemini-3.8-flash-tts",
       "voice": "Zephyr",
       "url": "collections/audio/shi2e4ryue4e4rshi2wu3ri4shi4ni3deshe1ngri4ma.mp3"
     },
     {
       "text": "jīntiānshìmíngwéndeshēngrìwǒmenqǐngtāchīdàcān",
       "mimeType": "audio/mpeg",
-      "durationMs": 6680,
-      "model": "gemini-3.1-flash-tts-preview",
+      "durationMs": 7296,
+      "model": "gemini-3.8-flash-tts",
       "voice": "Zephyr",
       "url": "collections/audio/ji1ntia1nshi4mi2ngwe2ndeshe1ngri4wo3menqi3ngta1chi1da4ca1n.mp3"
     },
     {
       "text": "dàgēmíngtiānshìjǐyuèjǐhào",
       "mimeType": "audio/mpeg",
-      "durationMs": 5240,
-      "model": "gemini-3.1-flash-tts-preview",
+      "durationMs": 4800,
+      "model": "gemini-3.8-flash-tts",
       "voice": "Zephyr",
       "url": "collections/audio/da4ge1mi2ngtia1nshi4ji3yue4ji3ha4o.mp3"
     },
     {
       "text": "míngtiānshìbāyuèshíyīhàoòumíngtiānshìnǐdeshēngrì",
       "mimeType": "audio/mpeg",
-      "durationMs": 8080,
-      "model": "gemini-3.1-flash-tts-preview",
+      "durationMs": 8688,
+      "model": "gemini-3.8-flash-tts",
       "voice": "Zephyr",
       "url": "collections/audio/mi2ngtia1nshi4ba1yue4shi2yi1ha4oo4umi2ngtia1nshi4ni3deshe1ngri4.mp3"
     },
     {
       "text": "nǐjīnniánjǐsuì",
       "mimeType": "audio/mpeg",
-      "durationMs": 2880,
-      "model": "gemini-3.1-flash-tts-preview",
+      "durationMs": 2976,
+      "model": "gemini-3.8-flash-tts",
       "voice": "Zephyr",
       "url": "collections/audio/ni3ji1nnia2nji3sui4.mp3"
     },
     {
       "text": "wǒyàoyìshuāngyùndòngxiékěyǐma",
       "mimeType": "audio/mpeg",
-      "durationMs": 5160,
-      "model": "gemini-3.1-flash-tts-preview",
+      "durationMs": 4680,
+      "model": "gemini-3.8-flash-tts",
       "voice": "Zephyr",
       "url": "collections/audio/wo3ya4oyi4shua1ngyu4ndo4ngxie2ke3yi3ma.mp3"
     },
     {
-      "text": "wángxiānshengdeshēngrìshìshíyuèshírì",
-      "mimeType": "audio/mpeg",
-      "durationMs": 6040,
-      "model": "gemini-3.1-flash-tts-preview",
-      "voice": "Zephyr",
-      "url": "collections/audio/wa2ngxia1nshengdeshe1ngri4shi4shi2yue4shi2ri4.mp3"
-    },
-    {
       "text": "qǐngnǐxiàwǔgěiwǒdǎdiànhuàhǎobùhǎo",
       "mimeType": "audio/mpeg",
-      "durationMs": 5840,
-      "model": "gemini-3.1-flash-tts-preview",
+      "durationMs": 5784,
+      "model": "gemini-3.8-flash-tts",
       "voice": "Zephyr",
       "url": "collections/audio/qi3ngni3xia4wu3ge3iwo3da3dia4nhua4ha3obu4ha3o.mp3"
+    },
+    {
+      "text": "nǐdeshēngrìjǐyuèjǐhào",
+      "mimeType": "audio/mpeg",
+      "durationMs": 4032,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/ni3deshe1ngri4ji3yue4ji3ha4o.mp3"
+    },
+    {
+      "text": "tādeshēngrìshìyīyuèshíhàobúshìèryuèjiǔhào",
+      "mimeType": "audio/mpeg",
+      "durationMs": 7656,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/ta1deshe1ngri4shi4yi1yue4shi2ha4obu2shi4e4ryue4jiu3ha4o.mp3"
+    },
+    {
+      "text": "jīntiānbúshìwǒdeshēngrì",
+      "mimeType": "audio/mpeg",
+      "durationMs": 3792,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/ji1ntia1nbu2shi4wo3deshe1ngri4.mp3"
+    },
+    {
+      "text": "línxiǎojiějīnniánèrshísānsuìtādeshēngrìshìshíyīyuèèrshíhào",
+      "mimeType": "audio/mpeg",
+      "durationMs": 9408,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/li2nxia3ojie3ji1nnia2ne4rshi2sa1nsui4ta1deshe1ngri4shi4shi2yi1yue4e4rshi2ha4o.mp3"
+    },
+    {
+      "text": "nǐyàoshénmeshēngrìlǐwù",
+      "mimeType": "audio/mpeg",
+      "durationMs": 4176,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/ni3ya4oshe2nmeshe1ngri4li3wu4.mp3"
+    },
+    {
+      "text": "hǎowǒmenjīntiānwǎnshàngqùmǎi",
+      "mimeType": "audio/mpeg",
+      "durationMs": 4320,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/ha3owo3menji1ntia1nwa3nsha4ngqu4ma3i.mp3"
+    },
+    {
+      "text": "qīyuèsìhàoshìwǒdeshēngrìnǐyàosòngwǒshénme",
+      "mimeType": "audio/mpeg",
+      "durationMs": 6432,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/qi1yue4si4ha4oshi4wo3deshe1ngri4ni3ya4oso4ngwo3she2nme.mp3"
+    },
+    {
+      "text": "kěyǐméiwèntínǐxiǎngchīshénme",
+      "mimeType": "audio/mpeg",
+      "durationMs": 5160,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/ke3yi3me2iwe4nti2ni3xia3ngchi1she2nme.mp3"
     }
   ]
 }
