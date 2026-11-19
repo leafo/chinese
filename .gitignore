@@ -3,4 +3,4 @@ dist/*.js
 !dist/sw.js
 dist/*.css
 .env
-.audio-build/
+.audio-build*/

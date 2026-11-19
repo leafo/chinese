@@ -1,0 +1,838 @@
+{
+  "format": "chinese-collection-export",
+  "version": 2,
+  "exportedAt": "2026-11-19T18:13:18.460826Z",
+  "collection": {
+    "name": "Chapter 15",
+    "notes": "What do you think about this coat?",
+    "objectives": "Identify different articles of clothing; describe the color, size and price of clothing; express likes/dislikes and comment on clothing; identify different methods of payment during shopping"
+  },
+  "words": [
+    {
+      "traditional": "外套",
+      "simplified": "外套",
+      "pinyin": "wàitào",
+      "english": "coat, jacket",
+      "notes": "Part of speech: N"
+    },
+    {
+      "traditional": "看",
+      "simplified": "看",
+      "pinyin": "kàn",
+      "english": "to see, to look",
+      "notes": "Part of speech: V"
+    },
+    {
+      "traditional": "樣子",
+      "simplified": "样子",
+      "pinyin": "yàngzi",
+      "english": "style",
+      "notes": "Part of speech: N"
+    },
+    {
+      "traditional": "顏色",
+      "simplified": "颜色",
+      "pinyin": "yánsè",
+      "english": "color",
+      "notes": "Part of speech: N"
+    },
+    {
+      "traditional": "好看",
+      "simplified": "好看",
+      "pinyin": "hǎokàn",
+      "english": "nice, pretty",
+      "notes": "Part of speech: Vs"
+    },
+    {
+      "traditional": "藍色",
+      "simplified": "蓝色",
+      "pinyin": "lánsè",
+      "english": "blue",
+      "notes": "Part of speech: N"
+    },
+    {
+      "traditional": "黑色",
+      "simplified": "黑色",
+      "pinyin": "hēisè",
+      "english": "black",
+      "notes": "Part of speech: N"
+    },
+    {
+      "traditional": "穿",
+      "simplified": "穿",
+      "pinyin": "chuān",
+      "english": "to wear",
+      "notes": "Part of speech: V"
+    },
+    {
+      "traditional": "最近",
+      "simplified": "最近",
+      "pinyin": "zuìjìn",
+      "english": "recently",
+      "notes": "Part of speech: Adv"
+    },
+    {
+      "traditional": "胖",
+      "simplified": "胖",
+      "pinyin": "pàng",
+      "english": "fat",
+      "notes": "Part of speech: Vs"
+    },
+    {
+      "traditional": "了",
+      "simplified": "了",
+      "pinyin": "le",
+      "english": "sentence final particle indicating a change of status",
+      "notes": "Part of speech: Ptc"
+    },
+    {
+      "traditional": "得",
+      "simplified": "得",
+      "pinyin": "děi",
+      "english": "to have to, must",
+      "notes": "Part of speech: Vaux"
+    },
+    {
+      "traditional": "條",
+      "simplified": "条",
+      "pinyin": "tiáo",
+      "english": "measure word for skirts and pants",
+      "notes": "Part of speech: M"
+    },
+    {
+      "traditional": "裙子",
+      "simplified": "裙子",
+      "pinyin": "qúnzi",
+      "english": "skirt",
+      "notes": "Part of speech: N"
+    },
+    {
+      "traditional": "白色",
+      "simplified": "白色",
+      "pinyin": "báisè",
+      "english": "white",
+      "notes": "Part of speech: N"
+    },
+    {
+      "traditional": "試",
+      "simplified": "试",
+      "pinyin": "shì",
+      "english": "to try",
+      "notes": "Part of speech: V"
+    },
+    {
+      "traditional": "雖然",
+      "simplified": "虽然",
+      "pinyin": "suīrán",
+      "english": "although",
+      "notes": "Part of speech: Conj"
+    },
+    {
+      "traditional": "塊",
+      "simplified": "块",
+      "pinyin": "kuài",
+      "english": "measure word for monetary unit/dollar",
+      "notes": "Part of speech: M"
+    },
+    {
+      "traditional": "錢",
+      "simplified": "钱",
+      "pinyin": "qián",
+      "english": "money",
+      "notes": "Part of speech: N"
+    },
+    {
+      "traditional": "長褲",
+      "simplified": "长裤",
+      "pinyin": "chángkù",
+      "english": "pants (long)",
+      "notes": "Part of speech: N"
+    },
+    {
+      "traditional": "一共",
+      "simplified": "一共",
+      "pinyin": "yígòng",
+      "english": "altogether",
+      "notes": "Part of speech: Adv"
+    },
+    {
+      "traditional": "運動衫",
+      "simplified": "运动衫",
+      "pinyin": "yùndòngshān",
+      "english": "T-shirt",
+      "notes": "Part of speech: N"
+    },
+    {
+      "traditional": "毛",
+      "simplified": "毛",
+      "pinyin": "máo",
+      "english": "measure word for monetary unit/ten cents",
+      "notes": "Part of speech: M"
+    },
+    {
+      "traditional": "付",
+      "simplified": "付",
+      "pinyin": "fù",
+      "english": "to pay",
+      "notes": "Part of speech: V"
+    },
+    {
+      "traditional": "現金",
+      "simplified": "现金",
+      "pinyin": "xiànjīn",
+      "english": "cash",
+      "notes": "Part of speech: N"
+    },
+    {
+      "traditional": "信用卡",
+      "simplified": "信用卡",
+      "pinyin": "xìnyòngkǎ",
+      "english": "credit card",
+      "notes": "Part of speech: N"
+    },
+    {
+      "traditional": "再",
+      "simplified": "再",
+      "pinyin": "zài",
+      "english": "again",
+      "notes": "Part of speech: Adv"
+    },
+    {
+      "traditional": "付錢",
+      "simplified": "付钱",
+      "pinyin": "fùqián",
+      "english": "to pay bills",
+      "notes": "Phrases"
+    },
+    {
+      "traditional": "中號",
+      "simplified": "中号",
+      "pinyin": "zhōnghào",
+      "english": "medium size",
+      "notes": "Phrases"
+    },
+    {
+      "traditional": "大號",
+      "simplified": "大号",
+      "pinyin": "dà hào",
+      "english": "large size",
+      "notes": "Phrases"
+    },
+    {
+      "traditional": "刷卡",
+      "simplified": "刷卡",
+      "pinyin": "shuākǎ",
+      "english": "to swipe card, to pay with a credit card",
+      "notes": "Phrases"
+    },
+    {
+      "traditional": "分",
+      "simplified": "分",
+      "pinyin": "fēn",
+      "english": "measure word for monetary unit/cent",
+      "notes": "Supplementary Vocabulary; Part of speech: M"
+    }
+  ],
+  "sentences": [
+    {
+      "traditional": "你看，這件外套怎麼樣？",
+      "simplified": "你看，这件外套怎么样？",
+      "pinyin": "Nǐ kàn, zhè jiàn wàitào zěnmeyàng?",
+      "english": "Look, what do you think of this coat?",
+      "notes": "",
+      "words_used": [
+        "看",
+        "外套"
+      ]
+    },
+    {
+      "traditional": "樣子不錯，顏色也很好看。",
+      "simplified": "样子不错，颜色也很好看。",
+      "pinyin": "Yàngzi búcuò, yánsè yě hěn hǎokàn.",
+      "english": "The style is nice, and the color looks good too.",
+      "notes": "",
+      "words_used": [
+        "样子",
+        "颜色",
+        "好看"
+      ]
+    },
+    {
+      "traditional": "藍色的很好看，可是我想買一件黑色的。",
+      "simplified": "蓝色的很好看，可是我想买一件黑色的。",
+      "pinyin": "Lánsè de hěn hǎokàn, kěshì wǒ xiǎng mǎi yí jiàn hēisè de.",
+      "english": "The blue one looks nice, but I want to buy a black one.",
+      "notes": "",
+      "words_used": [
+        "蓝色",
+        "好看",
+        "黑色"
+      ]
+    },
+    {
+      "traditional": "你穿中號的嗎？",
+      "simplified": "你穿中号的吗？",
+      "pinyin": "Nǐ chuān zhōnghào de ma?",
+      "english": "Do you wear a medium?",
+      "notes": "",
+      "words_used": [
+        "穿",
+        "中号"
+      ]
+    },
+    {
+      "traditional": "我最近胖了，中號的太小，得穿大號的。",
+      "simplified": "我最近胖了，中号的太小，得穿大号的。",
+      "pinyin": "Wǒ zuìjìn pàng le, zhōnghào de tài xiǎo, děi chuān dà hào de.",
+      "english": "I've gained weight recently. A medium is too small, so I have to wear a large.",
+      "notes": "",
+      "words_used": [
+        "最近",
+        "胖",
+        "了",
+        "中号",
+        "得",
+        "穿",
+        "大号"
+      ]
+    },
+    {
+      "traditional": "我不喝咖啡了。",
+      "simplified": "我不喝咖啡了。",
+      "pinyin": "Wǒ bù hē kāfēi le.",
+      "english": "I don't drink coffee anymore.",
+      "notes": "",
+      "words_used": [
+        "了"
+      ]
+    },
+    {
+      "traditional": "我想買一條白色的裙子。",
+      "simplified": "我想买一条白色的裙子。",
+      "pinyin": "Wǒ xiǎng mǎi yì tiáo báisè de qúnzi.",
+      "english": "I want to buy a white skirt.",
+      "notes": "",
+      "words_used": [
+        "条",
+        "白色",
+        "裙子"
+      ]
+    },
+    {
+      "traditional": "很好看，你試一下吧！",
+      "simplified": "很好看，你试一下吧！",
+      "pinyin": "Hěn hǎokàn, nǐ shì yíxià ba!",
+      "english": "It looks nice, try it on!",
+      "notes": "",
+      "words_used": [
+        "好看",
+        "试"
+      ]
+    },
+    {
+      "traditional": "雖然這條裙子很好看，可是太貴了。",
+      "simplified": "虽然这条裙子很好看，可是太贵了。",
+      "pinyin": "Suīrán zhè tiáo qúnzi hěn hǎokàn, kěshì tài guì le.",
+      "english": "Although this skirt looks nice, it's too expensive.",
+      "notes": "",
+      "words_used": [
+        "虽然",
+        "条",
+        "裙子",
+        "好看",
+        "了"
+      ]
+    },
+    {
+      "traditional": "這條長褲一百二十塊錢。",
+      "simplified": "这条长裤一百二十块钱。",
+      "pinyin": "Zhè tiáo chángkù yìbǎi èrshí kuài qián.",
+      "english": "These pants are one hundred twenty dollars.",
+      "notes": "",
+      "words_used": [
+        "条",
+        "长裤",
+        "块",
+        "钱"
+      ]
+    },
+    {
+      "traditional": "小姐，請問一共多少錢？",
+      "simplified": "小姐，请问一共多少钱？",
+      "pinyin": "Xiǎojiě, qǐngwèn yígòng duōshǎo qián?",
+      "english": "Miss, how much is it altogether?",
+      "notes": "",
+      "words_used": [
+        "一共",
+        "钱"
+      ]
+    },
+    {
+      "traditional": "兩件運動衫，一條長褲，一共一百一十六塊五毛錢。",
+      "simplified": "两件运动衫，一条长裤，一共一百一十六块五毛钱。",
+      "pinyin": "Liǎng jiàn yùndòngshān, yì tiáo chángkù, yígòng yìbǎi yīshíliù kuài wǔ máo qián.",
+      "english": "Two T-shirts and a pair of pants, one hundred sixteen dollars and fifty cents altogether.",
+      "notes": "",
+      "words_used": [
+        "运动衫",
+        "条",
+        "长裤",
+        "一共",
+        "块",
+        "毛",
+        "钱"
+      ]
+    },
+    {
+      "traditional": "這件外套四十五塊六毛八分錢。",
+      "simplified": "这件外套四十五块六毛八分钱。",
+      "pinyin": "Zhè jiàn wàitào sìshíwǔ kuài liù máo bā fēn qián.",
+      "english": "This coat is forty-five dollars and sixty-eight cents.",
+      "notes": "",
+      "words_used": [
+        "外套",
+        "块",
+        "毛",
+        "分",
+        "钱"
+      ]
+    },
+    {
+      "traditional": "您要刷卡還是付現金？",
+      "simplified": "您要刷卡还是付现金？",
+      "pinyin": "Nín yào shuākǎ háishì fù xiànjīn?",
+      "english": "Would you like to pay by card or in cash?",
+      "notes": "",
+      "words_used": [
+        "刷卡",
+        "付",
+        "现金"
+      ]
+    },
+    {
+      "traditional": "我刷卡，這是我的信用卡。",
+      "simplified": "我刷卡，这是我的信用卡。",
+      "pinyin": "Wǒ shuākǎ, zhè shì wǒ de xìnyòngkǎ.",
+      "english": "I'll pay by card. Here is my credit card.",
+      "notes": "",
+      "words_used": [
+        "刷卡",
+        "信用卡"
+      ]
+    },
+    {
+      "traditional": "林小姐，我們去付錢吧。",
+      "simplified": "林小姐，我们去付钱吧。",
+      "pinyin": "Lín xiǎojiě, wǒmen qù fùqián ba.",
+      "english": "Miss Lin, let's go pay.",
+      "notes": "",
+      "words_used": [
+        "付钱"
+      ]
+    },
+    {
+      "traditional": "這是您的東西，謝謝！歡迎再來。",
+      "simplified": "这是您的东西，谢谢！欢迎再来。",
+      "pinyin": "Zhè shì nín de dōngxi, xièxie! Huānyíng zài lái.",
+      "english": "Here are your things, thank you! Please come again.",
+      "notes": "",
+      "words_used": [
+        "再"
+      ]
+    }
+  ],
+  "audio_clips": [
+    {
+      "text": "wàitào",
+      "mimeType": "audio/mpeg",
+      "durationMs": 1368,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/wa4ita4o.mp3"
+    },
+    {
+      "text": "kàn",
+      "mimeType": "audio/mpeg",
+      "durationMs": 1008,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/ka4n.mp3"
+    },
+    {
+      "text": "yàngzi",
+      "mimeType": "audio/mpeg",
+      "durationMs": 1248,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/ya4ngzi.mp3"
+    },
+    {
+      "text": "yánsè",
+      "mimeType": "audio/mpeg",
+      "durationMs": 1464,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/ya2nse4.mp3"
+    },
+    {
+      "text": "hǎokàn",
+      "mimeType": "audio/mpeg",
+      "durationMs": 1320,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/ha3oka4n.mp3"
+    },
+    {
+      "text": "lánsè",
+      "mimeType": "audio/mpeg",
+      "durationMs": 1392,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/la2nse4.mp3"
+    },
+    {
+      "text": "hēisè",
+      "mimeType": "audio/mpeg",
+      "durationMs": 1368,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/he1ise4.mp3"
+    },
+    {
+      "text": "chuān",
+      "mimeType": "audio/mpeg",
+      "durationMs": 1080,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/chua1n.mp3"
+    },
+    {
+      "text": "zuìjìn",
+      "mimeType": "audio/mpeg",
+      "durationMs": 1272,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/zui4ji4n.mp3"
+    },
+    {
+      "text": "pàng",
+      "mimeType": "audio/mpeg",
+      "durationMs": 1008,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/pa4ng.mp3"
+    },
+    {
+      "text": "le",
+      "mimeType": "audio/mpeg",
+      "durationMs": 792,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/le.mp3"
+    },
+    {
+      "text": "děi",
+      "mimeType": "audio/mpeg",
+      "durationMs": 1128,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/de3i.mp3"
+    },
+    {
+      "text": "tiáo",
+      "mimeType": "audio/mpeg",
+      "durationMs": 1176,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/tia2o.mp3"
+    },
+    {
+      "text": "qúnzi",
+      "mimeType": "audio/mpeg",
+      "durationMs": 1224,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/qu2nzi.mp3"
+    },
+    {
+      "text": "báisè",
+      "mimeType": "audio/mpeg",
+      "durationMs": 1296,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/ba2ise4.mp3"
+    },
+    {
+      "text": "shì",
+      "mimeType": "audio/mpeg",
+      "durationMs": 1080,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/shi4.mp3"
+    },
+    {
+      "text": "suīrán",
+      "mimeType": "audio/mpeg",
+      "durationMs": 1512,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/sui1ra2n.mp3"
+    },
+    {
+      "text": "kuài",
+      "mimeType": "audio/mpeg",
+      "durationMs": 1008,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/kua4i.mp3"
+    },
+    {
+      "text": "qián",
+      "mimeType": "audio/mpeg",
+      "durationMs": 1248,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/qia2n.mp3"
+    },
+    {
+      "text": "chángkù",
+      "mimeType": "audio/mpeg",
+      "durationMs": 1272,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/cha2ngku4.mp3"
+    },
+    {
+      "text": "yígòng",
+      "mimeType": "audio/mpeg",
+      "durationMs": 1296,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/yi2go4ng.mp3"
+    },
+    {
+      "text": "yùndòngshān",
+      "mimeType": "audio/mpeg",
+      "durationMs": 1632,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/yu4ndo4ngsha1n.mp3"
+    },
+    {
+      "text": "máo",
+      "mimeType": "audio/mpeg",
+      "durationMs": 1032,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/ma2o.mp3"
+    },
+    {
+      "text": "fù",
+      "mimeType": "audio/mpeg",
+      "durationMs": 1056,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/fu4.mp3"
+    },
+    {
+      "text": "xiànjīn",
+      "mimeType": "audio/mpeg",
+      "durationMs": 1488,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/xia4nji1n.mp3"
+    },
+    {
+      "text": "xìnyòngkǎ",
+      "mimeType": "audio/mpeg",
+      "durationMs": 1776,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/xi4nyo4ngka3.mp3"
+    },
+    {
+      "text": "zài",
+      "mimeType": "audio/mpeg",
+      "durationMs": 960,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/za4i.mp3"
+    },
+    {
+      "text": "fùqián",
+      "mimeType": "audio/mpeg",
+      "durationMs": 1440,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/fu4qia2n.mp3"
+    },
+    {
+      "text": "zhōnghào",
+      "mimeType": "audio/mpeg",
+      "durationMs": 1248,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/zho1ngha4o.mp3"
+    },
+    {
+      "text": "dàhào",
+      "mimeType": "audio/mpeg",
+      "durationMs": 1296,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/da4ha4o.mp3"
+    },
+    {
+      "text": "shuākǎ",
+      "mimeType": "audio/mpeg",
+      "durationMs": 1464,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/shua1ka3.mp3"
+    },
+    {
+      "text": "fēn",
+      "mimeType": "audio/mpeg",
+      "durationMs": 1272,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/fe1n.mp3"
+    },
+    {
+      "text": "nǐkànzhèjiànwàitàozěnmeyàng",
+      "mimeType": "audio/mpeg",
+      "durationMs": 4224,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/ni3ka4nzhe4jia4nwa4ita4oze3nmeya4ng.mp3"
+    },
+    {
+      "text": "yàngzibúcuòyánsèyěhěnhǎokàn",
+      "mimeType": "audio/mpeg",
+      "durationMs": 5352,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/ya4ngzibu2cuo4ya2nse4ye3he3nha3oka4n.mp3"
+    },
+    {
+      "text": "lánsèdehěnhǎokànkěshìwǒxiǎngmǎiyíjiànhēisède",
+      "mimeType": "audio/mpeg",
+      "durationMs": 7152,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/la2nse4dehe3nha3oka4nke3shi4wo3xia3ngma3iyi2jia4nhe1ise4de.mp3"
+    },
+    {
+      "text": "nǐchuānzhōnghàodema",
+      "mimeType": "audio/mpeg",
+      "durationMs": 3120,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/ni3chua1nzho1ngha4odema.mp3"
+    },
+    {
+      "text": "wǒzuìjìnpànglezhōnghàodetàixiǎoděichuāndàhàode",
+      "mimeType": "audio/mpeg",
+      "durationMs": 7368,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/wo3zui4ji4npa4nglezho1ngha4odeta4ixia3ode3ichua1nda4ha4ode.mp3"
+    },
+    {
+      "text": "wǒbùhēkāfēile",
+      "mimeType": "audio/mpeg",
+      "durationMs": 3024,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/wo3bu4he1ka1fe1ile.mp3"
+    },
+    {
+      "text": "wǒxiǎngmǎiyìtiáobáisèdeqúnzi",
+      "mimeType": "audio/mpeg",
+      "durationMs": 4992,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/wo3xia3ngma3iyi4tia2oba2ise4dequ2nzi.mp3"
+    },
+    {
+      "text": "hěnhǎokànnǐshìyíxiàba",
+      "mimeType": "audio/mpeg",
+      "durationMs": 3792,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/he3nha3oka4nni3shi4yi2xia4ba.mp3"
+    },
+    {
+      "text": "suīránzhètiáoqúnzihěnhǎokànkěshìtàiguìle",
+      "mimeType": "audio/mpeg",
+      "durationMs": 6720,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/sui1ra2nzhe4tia2oqu2nzihe3nha3oka4nke3shi4ta4igui4le.mp3"
+    },
+    {
+      "text": "zhètiáochángkùyìbǎièrshíkuàiqián",
+      "mimeType": "audio/mpeg",
+      "durationMs": 5280,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/zhe4tia2ocha2ngku4yi4ba3ie4rshi2kua4iqia2n.mp3"
+    },
+    {
+      "text": "xiǎojiěqǐngwènyígòngduōshǎoqián",
+      "mimeType": "audio/mpeg",
+      "durationMs": 4488,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/xia3ojie3qi3ngwe4nyi2go4ngduo1sha3oqia2n.mp3"
+    },
+    {
+      "text": "liǎngjiànyùndòngshānyìtiáochángkùyígòngyìbǎiyīshíliùkuàiwǔmáoqián",
+      "mimeType": "audio/mpeg",
+      "durationMs": 9528,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/lia3ngjia4nyu4ndo4ngsha1nyi4tia2ocha2ngku4yi2go4ngyi4ba3iyi1shi2liu4kua4iwu3ma2oqia2n.mp3"
+    },
+    {
+      "text": "zhèjiànwàitàosìshíwǔkuàiliùmáobāfēnqián",
+      "mimeType": "audio/mpeg",
+      "durationMs": 6480,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/zhe4jia4nwa4ita4osi4shi2wu3kua4iliu4ma2oba1fe1nqia2n.mp3"
+    },
+    {
+      "text": "nínyàoshuākǎháishìfùxiànjīn",
+      "mimeType": "audio/mpeg",
+      "durationMs": 4608,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/ni2nya4oshua1ka3ha2ishi4fu4xia4nji1n.mp3"
+    },
+    {
+      "text": "wǒshuākǎzhèshìwǒdexìnyòngkǎ",
+      "mimeType": "audio/mpeg",
+      "durationMs": 5424,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/wo3shua1ka3zhe4shi4wo3dexi4nyo4ngka3.mp3"
+    },
+    {
+      "text": "línxiǎojiěwǒmenqùfùqiánba",
+      "mimeType": "audio/mpeg",
+      "durationMs": 4152,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/li2nxia3ojie3wo3menqu4fu4qia2nba.mp3"
+    },
+    {
+      "text": "zhèshìníndedōngxixièxiehuānyíngzàilái",
+      "mimeType": "audio/mpeg",
+      "durationMs": 6024,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/zhe4shi4ni2ndedo1ngxixie4xiehua1nyi2ngza4ila2i.mp3"
+    }
+  ]
+}

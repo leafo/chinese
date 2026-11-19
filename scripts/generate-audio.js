@@ -7,9 +7,11 @@
 // fixed loudness with a peak limiter -> fixed padding -> mp3.
 //
 // Usage:
-//   node --env-file=.env scripts/generate-audio.js [--out DIR] [--model NAME] [--force] [--chapter N]... [ITEM...]
+//   node --env-file=.env scripts/generate-audio.js [--out DIR] [--model NAME] [--force] [--install] [--chapter N]... [ITEM...]
 // ITEM is an item's traditional text, simplified text, or audio key (e.g. ni3ha3o).
 // With no ITEM or --chapter, nothing is generated.
+// --install copies the selected clips into dist/collections/audio, updates the
+// audio_clips records of the chapters they belong to, and regenerates the manifest.
 
 const fs = require('fs');
 const path = require('path');
@@ -62,12 +64,16 @@ function firstVariant(text) {
   return text.split('/').map(s => s.trim()).find(Boolean) || text;
 }
 
-// Same as audioKey in src/audio.js, converted to the numbered form used for filenames
-function audioFileKey(pinyin) {
+// Same as audioKey in src/audio.js: the key audio_clips records are stored under
+function audioKey(pinyin) {
   return firstVariant(pinyin)
     .toLowerCase()
-    .replace(/[^a-zA-Zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü]/g, '')
-    .replace(/[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü]/g, ch => TONE_MAP[ch]);
+    .replace(/[^a-zA-Zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü]/g, '');
+}
+
+// audioKey in the numbered form used for filenames
+function audioFileKey(pinyin) {
+  return audioKey(pinyin).replace(/[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü]/g, ch => TONE_MAP[ch]);
 }
 
 // Pattern words like 又……又…… become 又，又 so the gaps are a short comma pause.
@@ -155,6 +161,8 @@ function loadItems() {
           kind,
           chapter,
           key: audioFileKey(item.pinyin),
+          recordKey: audioKey(item.pinyin),
+          file: entry.file,
           traditional: item.traditional,
           simplified: item.simplified,
           pinyin: item.pinyin,
@@ -354,6 +362,7 @@ function parseArgs(argv) {
     const arg = argv[i];
     if (arg === '--out') opts.out = path.resolve(argv[++i]);
     else if (arg === '--force') opts.force = true;
+    else if (arg === '--install') opts.install = true;
     else if (arg === '--model') opts.model = argv[++i];
     else if (arg === '--chapter') opts.chapters.push(Number(argv[++i]));
     else opts.items.push(arg);
@@ -388,10 +397,15 @@ async function main() {
   const metaFile = path.join(opts.out, 'audio-meta.json');
   const meta = fs.existsSync(metaFile) ? JSON.parse(fs.readFileSync(metaFile, 'utf-8')) : {};
 
+  // Homophones like 是/试 share a key and one clip, so a clip recorded from any of
+  // them is current
+  const textsByKey = new Map();
+  for (const item of all) textsByKey.set(item.key, [...(textsByKey.get(item.key) || []), item.text]);
+
   fs.mkdirSync(path.join(opts.out, 'raw'), { recursive: true });
   const queue = [...selected.values()].filter(item => {
     const m = meta[item.key];
-    return opts.force || !m || m.promptVersion !== PROMPT_VERSION || m.model !== opts.model || m.text !== item.text
+    return opts.force || !m || m.promptVersion !== PROMPT_VERSION || m.model !== opts.model || !textsByKey.get(item.key).includes(m.text)
       || (m.promptStyle || 'inline') !== promptStyle(opts.model) || m.processVersion !== PROCESS_VERSION
       || !fs.existsSync(path.join(opts.out, `${item.key}.mp3`));
   });
@@ -414,6 +428,45 @@ async function main() {
     }
   };
   await Promise.all(Array.from({ length: CONCURRENCY }, worker));
+
+  if (opts.install) {
+    if (process.exitCode) {
+      console.error('Not installing: some clips failed.');
+      return;
+    }
+    install(all.filter(item => selected.has(item.key)), meta, opts.out);
+  }
+}
+
+// An item that appears in several chapters gets a record in each.
+function install(items, meta, out) {
+  const audioDir = path.join(COLLECTIONS_DIR, 'audio');
+  for (const key of new Set(items.map(item => item.key))) {
+    fs.copyFileSync(path.join(out, `${key}.mp3`), path.join(audioDir, `${key}.mp3`));
+  }
+
+  for (const file of new Set(items.map(item => item.file))) {
+    const collectionFile = path.join(COLLECTIONS_DIR, file);
+    const data = JSON.parse(fs.readFileSync(collectionFile, 'utf-8'));
+    const clips = data.audio_clips || [];
+    for (const item of items.filter(it => it.file === file)) {
+      const url = `collections/audio/${item.key}.mp3`;
+      const fields = {
+        mimeType: 'audio/mpeg',
+        durationMs: Math.round(duration(path.join(audioDir, `${item.key}.mp3`)) * 1000),
+        model: meta[item.key].model,
+        voice: meta[item.key].voice,
+      };
+      const existing = clips.find(clip => clip.url === url);
+      if (existing) Object.assign(existing, fields);
+      else clips.push({ text: item.recordKey, ...fields, url });
+    }
+    data.audio_clips = clips;
+    fs.writeFileSync(collectionFile, JSON.stringify(data, null, 2) + '\n');
+  }
+
+  execFileSync('node', [path.join(__dirname, 'generate-audio-manifest.js')], { stdio: 'inherit' });
+  console.log(`Installed ${items.length} clips into ${new Set(items.map(item => item.file)).size} collection files`);
 }
 
 main();

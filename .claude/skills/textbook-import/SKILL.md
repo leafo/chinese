@@ -96,7 +96,15 @@ Write it with `json.dump(..., ensure_ascii=False, indent=2)` plus a trailing new
 
 ## Audio
 
-The user generates TTS separately, so new chapters have no `audio_clips`. Never edit `audio_clips` arrays or `src/audio-manifest.js`. A clip is keyed by the item's pinyin (first variant, lowercased, letters and tone marks only; see `audioKey` in `src/audio.js`). So changing spacing, capitalization or punctuation is free, but changing a tone or syllable of an existing word or sentence orphans its clip. Avoid that unless fixing a real error, and always report which clips you orphaned.
+Clips come from `scripts/generate-audio.js` (Gemini TTS with a fixed voice, accent and pace, then trimming, loudness normalization and padding). After a chapter's JSON passes the checks:
+
+```bash
+node --env-file=.env scripts/generate-audio.js --install --chapter N
+```
+
+This generates only the missing or stale clips into `.audio-build/`, copies them to `dist/collections/audio/`, adds or updates the chapter's `audio_clips` records, and regenerates `src/audio-manifest.js`. Never hand-edit `audio_clips` or the manifest; rerun `--install` instead. Clips logged `OUT OF RANGE` are slightly fast or slow; short single falling-tone syllables (这, 对, 再) always are, and are fine. Tell the user about any others, and about any `FAILED` items.
+
+A clip is keyed by the item's pinyin (first variant, lowercased, letters and tone marks only; see `audioKey` in `src/audio.js`), so homophones such as 是/试 share one clip. Changing spacing, capitalization or punctuation is free, but changing a tone or syllable of an existing word or sentence orphans its clip: delete the orphaned mp3 (if no other item uses it) and its `audio_clips` record, then rerun `--install`.
 
 ## Workflow
 
@@ -104,8 +112,8 @@ The user generates TTS separately, so new chapters have no `audio_clips`. Never 
 2. Find the lesson's pages and read the objectives, vocab, phrases, supplementary, grammar and Read-aloud pages.
 3. Write `collection-chapter-N.json` with a script in `.book-extract/scripts/`.
 4. Run `python3 -I .claude/skills/textbook-import/scripts/check_collections.py`. It validates every chapter, adds or refreshes `index.json` entries, and lists orphaned audio relative to HEAD. Fix every ERROR.
-5. Run `npm run build`.
+5. Generate and install the chapter's audio (see Audio), then run `npm run build`.
 6. Show the user `python3 -I .claude/skills/textbook-import/scripts/review_diff.py N` (words with pinyin and English, then sentences) so they can audit, and call out anything you were unsure about.
-7. Don't stage or commit until the user asks. When they do, stage only `dist/collections/` files (the PDFs and backups in the repo root stay untracked).
+7. Don't stage or commit until the user asks. When they do, stage only `dist/collections/` files and `src/audio-manifest.js` (the PDFs and backups in the repo root stay untracked).
 
 For several chapters at once, one subagent per one or two chapters works well. Give each one this skill's rules and have them edit only their own chapter files; run `check_collections.py` yourself afterwards.

@@ -411,7 +411,7 @@
     },
     {
       "mimeType": "audio/mpeg",
-      "durationMs": 1056,
+      "durationMs": 1080,
       "model": "gemini-3.8-flash-tts",
       "voice": "Zephyr",
       "text": "shì",

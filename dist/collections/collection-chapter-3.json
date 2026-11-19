@@ -490,7 +490,7 @@
     },
     {
       "mimeType": "audio/mpeg",
-      "durationMs": 1008,
+      "durationMs": 960,
       "model": "gemini-3.8-flash-tts",
       "voice": "Zephyr",
       "text": "zài",

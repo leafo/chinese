@@ -96,5 +96,12 @@
     "notes": "I would like a cup of hot coffee",
     "wordCount": 25,
     "sentenceCount": 18
+  },
+  {
+    "file": "collection-chapter-15.json",
+    "name": "Chapter 15",
+    "notes": "What do you think about this coat?",
+    "wordCount": 32,
+    "sentenceCount": 17
   }
 ]
