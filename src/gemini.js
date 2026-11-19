@@ -1,12 +1,10 @@
 import { config } from './config.js';
 import { sampleWords, formatWordList, generateSentencesPrompt } from './prompts.js';
 import { encodeImageFile } from './imageFiles.js';
+import { TTS_MODEL, TTS_VOICE, guessTtsKind, speakableText, speakablePinyin, ttsRequestParts } from './ttsDirections.mjs';
 
 const GEMINI_API_BASE = 'https://generativelanguage.googleapis.com/v1beta';
 const GEMINI_MODEL = 'gemini-flash-latest';
-// const GEMINI_TTS_MODEL = 'gemini-2.5-pro-preview-tts';
-const GEMINI_TTS_MODEL = 'gemini-3.1-flash-tts-preview';
-const GEMINI_TTS_VOICE = 'Zephyr';
 
 const WORDS_RESPONSE_SCHEMA = {
   type: "object",
@@ -504,15 +502,18 @@ export async function generateSentences(words, { count = 10, objectives, additio
   return geminiRequest(requestBody, { signal });
 }
 
-export async function generateTts(text, { signal } = {}) {
+// Uses the same directions as the prerecorded clips. pinyin is optional but keeps
+// tones and neutral tones right; kind ('word' or 'sentence') is guessed from the
+// text when not given.
+export async function generateTts(text, { signal, pinyin, kind } = {}) {
   const requestBody = {
     contents: [
       {
-        parts: [
-          {
-            text: `Read slowly in proper chinese pronunciation appropriate for a learner\n${text}`
-          }
-        ]
+        parts: ttsRequestParts({
+          kind: kind || guessTtsKind(text),
+          text: speakableText(text),
+          pinyin: pinyin ? speakablePinyin(pinyin) : null,
+        }),
       }
     ],
     generationConfig: {
@@ -520,7 +521,7 @@ export async function generateTts(text, { signal } = {}) {
       speechConfig: {
         voiceConfig: {
           prebuiltVoiceConfig: {
-            voiceName: GEMINI_TTS_VOICE
+            voiceName: TTS_VOICE
           }
         }
       }
@@ -529,7 +530,7 @@ export async function generateTts(text, { signal } = {}) {
 
   const response = await geminiFetch('generateContent', requestBody, {
     signal,
-    model: GEMINI_TTS_MODEL,
+    model: TTS_MODEL,
   });
 
   const data = await response.json();
@@ -557,8 +558,8 @@ export async function generateTts(text, { signal } = {}) {
     blob,
     mimeType: 'audio/wav',
     durationMs,
-    model: GEMINI_TTS_MODEL,
-    voice: GEMINI_TTS_VOICE,
+    model: TTS_MODEL,
+    voice: TTS_VOICE,
   };
 }
 

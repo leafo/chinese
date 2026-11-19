@@ -88,7 +88,8 @@ export async function getOrGenerateAudio(text, { signal, chineseText, force } = 
     return record;
   }
 
-  const result = await generateTts(chineseText || text, { signal });
+  // text is the audio key, which is the pinyin written without spaces
+  const result = await generateTts(chineseText || text, { signal, pinyin: chineseText ? text : null });
 
   const record = {
     text,

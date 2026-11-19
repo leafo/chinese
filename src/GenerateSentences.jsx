@@ -319,7 +319,7 @@ function SentencePlayButton({ sentence, onAudioReady, ttsProvider }) {
 
     try {
       const tts = await getTtsFunction(ttsProvider);
-      const result = await tts(sentence.simplified, { signal: controller.signal });
+      const result = await tts(sentence.simplified, { signal: controller.signal, kind: 'sentence', pinyin: sentence.pinyin });
       if (mountedRef.current && !controller.signal.aborted) {
         onAudioReady(sentence.id, result);
         const audio = playBlob(result.blob);
@@ -528,7 +528,7 @@ function SentenceResults({ initialSentences, pinyinMap, wordIdMap, collectionIds
         const sentence = queue[current];
 
         try {
-          const result = await tts(sentence.simplified, { signal: controller.signal });
+          const result = await tts(sentence.simplified, { signal: controller.signal, kind: 'sentence', pinyin: sentence.pinyin });
           if (controller.signal.aborted) return;
 
           setSentences(prev => prev.map(s =>

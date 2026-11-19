@@ -16,12 +16,14 @@
 const fs = require('fs');
 const path = require('path');
 const { execFileSync, spawnSync } = require('child_process');
+const {
+  TTS_MODEL: DEFAULT_MODEL, TTS_VOICE: VOICE, firstVariant, speakableText, speakablePinyin,
+  usesSpeechMetadata, ttsRequestParts,
+} = require('../src/ttsDirections.mjs');
 
 const ROOT = path.join(__dirname, '..');
 const COLLECTIONS_DIR = path.join(ROOT, 'dist', 'collections');
 
-const DEFAULT_MODEL = 'gemini-3.8-flash-tts';
-const VOICE = 'Zephyr';
 // Bump PROMPT_VERSION when the prompt or model changes (clips are regenerated) and
 // PROCESS_VERSION when post-processing changes (kept raw takes are reprocessed)
 const PROMPT_VERSION = 5;
@@ -60,10 +62,6 @@ const TONE_MAP = {
   'ǖ': 'v1', 'ǘ': 'v2', 'ǚ': 'v3', 'ǜ': 'v4', 'ü': 'v',
 };
 
-function firstVariant(text) {
-  return text.split('/').map(s => s.trim()).find(Boolean) || text;
-}
-
 // Same as audioKey in src/audio.js: the key audio_clips records are stored under
 function audioKey(pinyin) {
   return firstVariant(pinyin)
@@ -76,20 +74,6 @@ function audioFileKey(pinyin) {
   return audioKey(pinyin).replace(/[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü]/g, ch => TONE_MAP[ch]);
 }
 
-// Pattern words like 又……又…… become 又，又 so the gaps are a short comma pause.
-// Parenthesized alternates like 哪里 (哪儿) are dropped, as the pinyin covers only the first.
-function speakableText(text) {
-  return firstVariant(text)
-    .replace(/\s*[(（][^)）]*[)）]\s*/g, '')
-    .replace(/[…]+/g, '，')
-    .replace(/^[，\s]+|[，\s]+$/g, '')
-    .replace(/，+/g, '，');
-}
-
-function speakablePinyin(pinyin) {
-  return firstVariant(pinyin).replace(/\s*(\.\.\.|…)+\s*/g, ', ').replace(/^[,\s]+|[,\s]+$/g, '');
-}
-
 function countSyllables(text) {
   return [...text].filter(ch => /\p{Script=Han}/u.test(ch)).length;
 }
@@ -98,54 +82,12 @@ function countPauses(text) {
   return (text.replace(/[，。？！、；：,.?!\s]+$/, '').match(/[，。？！、；：,.?!]+/g) || []).length;
 }
 
-// Shared delivery directions, so both request styles ask for the same performance
-const DIRECTIONS = {
-  word: {
-    role: 'A professional Mandarin teacher recording vocabulary for a language textbook.',
-    notes: pinyin => [
-      'Accent: Standard Mandarin (Putonghua) as heard on recordings for beginner language textbooks. No regional or Beijing colloquial features.',
-      'No erhua (儿化): never add an r-sound to the end of a syllable unless the character 儿 is written in the transcript (say 聊天 liáo tiān, not liáo tiānr).',
-      'Delivery: Say the word once, clearly, as one smooth connected word (not syllable by syllable), as if presenting it to a beginner. Full tones clearly articulated; neutral-tone syllables short and light. Calm, steady, neutral tone of voice, not expressive.',
-      'Pace: Slow and deliberate, the same pace for every word in the series. If the transcript contains a comma, it marks a slot in a grammar pattern: leave a short, even pause there.',
-      `Pronunciation: Follow this pinyin exactly, including neutral tones: ${pinyin}`,
-    ],
-  },
-  sentence: {
-    // Pace leads the style: as a later line, wording about speed was mostly ignored
-    pace: 'Speak a little slower than normal conversation, unhurried.',
-    role: 'A professional Mandarin teacher recording example sentences for a language textbook.',
-    notes: pinyin => [
-      'Accent: Standard Mandarin (Putonghua) as heard on recordings for beginner language textbooks. No regional or Beijing colloquial features.',
-      'No erhua (儿化): never add an r-sound to the end of a syllable unless the character 儿 is written in the transcript (say 聊天 liáo tiān, not liáo tiānr).',
-      'Delivery: Natural connected speech with correct tone sandhi, clearly enunciated for a beginner. Calm, steady, neutral tone of voice, not dramatic. Questions keep a natural question intonation. Short natural pauses at commas only. No hesitations or filler sounds.',
-      `Pronunciation: Follow this pinyin exactly, including neutral tones: ${pinyin}`,
-    ],
-  },
-};
-
-// Gemini 3.8+ TTS treats the text part as a verbatim transcript and may read inline
-// directions aloud, so directions go in the part's speechMetadata.style instead.
-// Earlier models take everything as one prompt with the transcript at the end.
-function usesSpeechMetadata(model) {
-  const version = model.match(/^gemini-(\d+(?:\.\d+)?)/)?.[1];
-  return Number(version) >= 3.8;
-}
-
 function promptStyle(model) {
   return usesSpeechMetadata(model) ? 'speech-metadata' : 'inline';
 }
 
 function buildParts(item, model) {
-  const { pace, role, notes } = DIRECTIONS[item.kind];
-  const lines = notes(item.speakPinyin);
-  if (usesSpeechMetadata(model)) {
-    return [{ text: item.text, speechMetadata: { style: [pace, role, ...lines].filter(Boolean).join('\n') } }];
-  }
-  const once = item.kind === 'word' ? 'Speak only the transcript.' : 'Speak only the transcript, once.';
-  return [{
-    text: `# AUDIO PROFILE\n${role}\n\n# DIRECTOR'S NOTES\n${[pace, ...lines].filter(Boolean).join('\n')}\n`
-      + `${once} Do not add, repeat or read out anything else.\n\n# TRANSCRIPT\n${item.text}`,
-  }];
+  return ttsRequestParts({ kind: item.kind, text: item.text, pinyin: item.speakPinyin }, model);
 }
 
 function loadItems() {
