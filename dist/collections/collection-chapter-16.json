@@ -1,0 +1,774 @@
+{
+  "format": "chinese-collection-export",
+  "version": 2,
+  "exportedAt": "2026-12-04T07:33:32.051558Z",
+  "collection": {
+    "name": "Chapter 16",
+    "notes": "We are moving next month",
+    "objectives": "Talk about directions and locations; describe distance between two places (e.g., near or far); list the facilities nearby"
+  },
+  "words": [
+    {
+      "traditional": "南區",
+      "simplified": "南区",
+      "pinyin": "nánqū",
+      "english": "southern district",
+      "notes": "Part of speech: N"
+    },
+    {
+      "traditional": "離",
+      "simplified": "离",
+      "pinyin": "lí",
+      "english": "(away) from",
+      "notes": "Part of speech: Prep"
+    },
+    {
+      "traditional": "遠",
+      "simplified": "远",
+      "pinyin": "yuǎn",
+      "english": "far",
+      "notes": "Part of speech: Vs"
+    },
+    {
+      "traditional": "從",
+      "simplified": "从",
+      "pinyin": "cóng",
+      "english": "from",
+      "notes": "Part of speech: Prep"
+    },
+    {
+      "traditional": "東區",
+      "simplified": "东区",
+      "pinyin": "dōngqū",
+      "english": "eastern district",
+      "notes": "Part of speech: N"
+    },
+    {
+      "traditional": "城市",
+      "simplified": "城市",
+      "pinyin": "chéngshì",
+      "english": "city",
+      "notes": "Part of speech: N"
+    },
+    {
+      "traditional": "附近",
+      "simplified": "附近",
+      "pinyin": "fùjìn",
+      "english": "vicinity",
+      "notes": "Part of speech: N"
+    },
+    {
+      "traditional": "那裡",
+      "simplified": "那里",
+      "pinyin": "nàlǐ / nàli",
+      "english": "that place, there",
+      "notes": "Part of speech: N"
+    },
+    {
+      "traditional": "近",
+      "simplified": "近",
+      "pinyin": "jìn",
+      "english": "near",
+      "notes": "Part of speech: Vs"
+    },
+    {
+      "traditional": "到",
+      "simplified": "到",
+      "pinyin": "dào",
+      "english": "(from)...to",
+      "notes": "Part of speech: Prep"
+    },
+    {
+      "traditional": "分鐘",
+      "simplified": "分钟",
+      "pinyin": "fēnzhōng",
+      "english": "minute",
+      "notes": "Part of speech: N"
+    },
+    {
+      "traditional": "超級市場",
+      "simplified": "超级市场",
+      "pinyin": "chāojíshìchǎng",
+      "english": "supermarket",
+      "notes": "Part of speech: N"
+    },
+    {
+      "traditional": "社區",
+      "simplified": "社区",
+      "pinyin": "shèqū",
+      "english": "community, neighborhood",
+      "notes": "Part of speech: N"
+    },
+    {
+      "traditional": "游泳池",
+      "simplified": "游泳池",
+      "pinyin": "yóuyǒngchí",
+      "english": "swimming pool",
+      "notes": "Part of speech: N"
+    },
+    {
+      "traditional": "天天",
+      "simplified": "天天",
+      "pinyin": "tiāntiān",
+      "english": "every day",
+      "notes": "Part of speech: N"
+    },
+    {
+      "traditional": "地方",
+      "simplified": "地方",
+      "pinyin": "dìfang / dìfāng",
+      "english": "place",
+      "notes": "Part of speech: N"
+    },
+    {
+      "traditional": "搬家",
+      "simplified": "搬家",
+      "pinyin": "bānjiā",
+      "english": "to move (home)",
+      "notes": "Phrases"
+    },
+    {
+      "traditional": "搬到",
+      "simplified": "搬到",
+      "pinyin": "bāndào",
+      "english": "to move to (a new place)",
+      "notes": "Phrases"
+    },
+    {
+      "traditional": "開車",
+      "simplified": "开车",
+      "pinyin": "kāichē",
+      "english": "to drive",
+      "notes": "Phrases"
+    },
+    {
+      "traditional": "多久",
+      "simplified": "多久",
+      "pinyin": "duōjiǔ",
+      "english": "how long",
+      "notes": "Phrases"
+    },
+    {
+      "traditional": "買菜",
+      "simplified": "买菜",
+      "pinyin": "mǎicài",
+      "english": "to go grocery shopping",
+      "notes": "Phrases"
+    },
+    {
+      "traditional": "游泳",
+      "simplified": "游泳",
+      "pinyin": "yóuyǒng",
+      "english": "to swim",
+      "notes": "Phrases"
+    },
+    {
+      "traditional": "從……到……",
+      "simplified": "从……到……",
+      "pinyin": "cóng...dào...",
+      "english": "from...to...",
+      "notes": "Grammar: distance between two places, e.g. 從我家到公司，開車要開十五分鐘"
+    },
+    {
+      "traditional": "走路",
+      "simplified": "走路",
+      "pinyin": "zǒulù",
+      "english": "to walk",
+      "notes": "Supplementary Vocabulary; Part of speech: V"
+    },
+    {
+      "traditional": "鐘頭",
+      "simplified": "钟头",
+      "pinyin": "zhōngtóu",
+      "english": "hour",
+      "notes": "Supplementary Vocabulary; Part of speech: N"
+    },
+    {
+      "traditional": "日本",
+      "simplified": "日本",
+      "pinyin": "Rìběn",
+      "english": "Japan",
+      "notes": "Supplementary Vocabulary; Part of speech: N"
+    },
+    {
+      "traditional": "蘋果",
+      "simplified": "苹果",
+      "pinyin": "píngguǒ",
+      "english": "apple",
+      "notes": "Supplementary Vocabulary; Part of speech: N"
+    }
+  ],
+  "sentences": [
+    {
+      "traditional": "聽說你下個月搬家？",
+      "simplified": "听说你下个月搬家？",
+      "pinyin": "Tīngshuō nǐ xià ge yuè bānjiā?",
+      "english": "I heard you're moving next month?",
+      "notes": "",
+      "words_used": [
+        "搬家"
+      ]
+    },
+    {
+      "traditional": "我現在住在南區，離公司太遠了。",
+      "simplified": "我现在住在南区，离公司太远了。",
+      "pinyin": "Wǒ xiànzài zhù zài nánqū, lí gōngsī tài yuǎn le.",
+      "english": "I live in the southern district now; it's too far from the office.",
+      "notes": "",
+      "words_used": [
+        "南区",
+        "离",
+        "远"
+      ]
+    },
+    {
+      "traditional": "你要搬到哪裡？",
+      "simplified": "你要搬到哪里？",
+      "pinyin": "Nǐ yào bāndào nǎlǐ?",
+      "english": "Where are you moving to?",
+      "notes": "",
+      "words_used": [
+        "搬到"
+      ]
+    },
+    {
+      "traditional": "我要從南區搬到東區，城市公園附近。",
+      "simplified": "我要从南区搬到东区，城市公园附近。",
+      "pinyin": "Wǒ yào cóng nánqū bāndào dōngqū, chéngshì gōngyuán fùjìn.",
+      "english": "I'm moving from the southern district to the eastern district, near City Park.",
+      "notes": "",
+      "words_used": [
+        "从",
+        "南区",
+        "搬到",
+        "东区",
+        "城市",
+        "附近"
+      ]
+    },
+    {
+      "traditional": "那裡離公司比較近。",
+      "simplified": "那里离公司比较近。",
+      "pinyin": "Nàlǐ lí gōngsī bǐjiào jìn.",
+      "english": "That place is closer to the office.",
+      "notes": "",
+      "words_used": [
+        "那里",
+        "离",
+        "近"
+      ]
+    },
+    {
+      "traditional": "從那裡到公司，你開車要開多久？",
+      "simplified": "从那里到公司，你开车要开多久？",
+      "pinyin": "Cóng nàlǐ dào gōngsī, nǐ kāichē yào kāi duōjiǔ?",
+      "english": "How long does it take you to drive from there to the office?",
+      "notes": "",
+      "words_used": [
+        "从",
+        "那里",
+        "到",
+        "开车",
+        "多久",
+        "从……到……"
+      ]
+    },
+    {
+      "traditional": "開車只要十五分鐘。",
+      "simplified": "开车只要十五分钟。",
+      "pinyin": "Kāichē zhǐ yào shíwǔ fēnzhōng.",
+      "english": "It's only a fifteen-minute drive.",
+      "notes": "",
+      "words_used": [
+        "开车",
+        "分钟"
+      ]
+    },
+    {
+      "traditional": "那裡附近有兩家超級市場，買菜很方便。",
+      "simplified": "那里附近有两家超级市场，买菜很方便。",
+      "pinyin": "Nàlǐ fùjìn yǒu liǎng jiā chāojíshìchǎng, mǎicài hěn fāngbiàn.",
+      "english": "There are two supermarkets near there, so grocery shopping is convenient.",
+      "notes": "",
+      "words_used": [
+        "那里",
+        "附近",
+        "超级市场",
+        "买菜"
+      ]
+    },
+    {
+      "traditional": "那個社區有一個很大的游泳池。",
+      "simplified": "那个社区有一个很大的游泳池。",
+      "pinyin": "Nà ge shèqū yǒu yí ge hěn dà de yóuyǒngchí.",
+      "english": "That neighborhood has a very big swimming pool.",
+      "notes": "",
+      "words_used": [
+        "社区",
+        "游泳池"
+      ]
+    },
+    {
+      "traditional": "王先生愛游泳，他天天都去游泳。",
+      "simplified": "王先生爱游泳，他天天都去游泳。",
+      "pinyin": "Wáng xiānsheng ài yóuyǒng, tā tiāntiān dōu qù yóuyǒng.",
+      "english": "Mr. Wang loves swimming; he goes swimming every day.",
+      "notes": "",
+      "words_used": [
+        "游泳",
+        "天天"
+      ]
+    },
+    {
+      "traditional": "我現在住的地方離學校很遠。",
+      "simplified": "我现在住的地方离学校很远。",
+      "pinyin": "Wǒ xiànzài zhù de dìfang lí xuéxiào hěn yuǎn.",
+      "english": "The place where I live now is very far from school.",
+      "notes": "",
+      "words_used": [
+        "地方",
+        "离",
+        "远"
+      ]
+    },
+    {
+      "traditional": "你家離學校遠不遠？",
+      "simplified": "你家离学校远不远？",
+      "pinyin": "Nǐ jiā lí xuéxiào yuǎn bu yuǎn?",
+      "english": "Is your house far from the school?",
+      "notes": "",
+      "words_used": [
+        "离",
+        "远"
+      ]
+    },
+    {
+      "traditional": "從我家到超級市場，走路只要十分鐘。",
+      "simplified": "从我家到超级市场，走路只要十分钟。",
+      "pinyin": "Cóng wǒ jiā dào chāojíshìchǎng, zǒulù zhǐ yào shí fēnzhōng.",
+      "english": "It's only a ten-minute walk from my house to the supermarket.",
+      "notes": "",
+      "words_used": [
+        "从",
+        "到",
+        "超级市场",
+        "走路",
+        "分钟",
+        "从……到……"
+      ]
+    },
+    {
+      "traditional": "林小姐每天跑步，跑一個鐘頭。",
+      "simplified": "林小姐每天跑步，跑一个钟头。",
+      "pinyin": "Lín xiǎojiě měitiān pǎobù, pǎo yí ge zhōngtóu.",
+      "english": "Miss Lin runs for an hour every day.",
+      "notes": "",
+      "words_used": [
+        "钟头"
+      ]
+    },
+    {
+      "traditional": "家文每天走路去學校，要走半個鐘頭。",
+      "simplified": "家文每天走路去学校，要走半个钟头。",
+      "pinyin": "Jiāwén měitiān zǒulù qù xuéxiào, yào zǒu bàn ge zhōngtóu.",
+      "english": "Jiawen walks to school every day; it takes half an hour.",
+      "notes": "",
+      "words_used": [
+        "走路",
+        "钟头"
+      ]
+    },
+    {
+      "traditional": "劉小姐給我的蘋果很好吃。",
+      "simplified": "刘小姐给我的苹果很好吃。",
+      "pinyin": "Liú xiǎojiě gěi wǒ de píngguǒ hěn hǎochī.",
+      "english": "The apple Miss Liu gave me was delicious.",
+      "notes": "",
+      "words_used": [
+        "苹果"
+      ]
+    },
+    {
+      "traditional": "明文想去日本玩兩個星期。",
+      "simplified": "明文想去日本玩两个星期。",
+      "pinyin": "Míngwén xiǎng qù Rìběn wán liǎng ge xīngqī.",
+      "english": "Mingwen wants to go to Japan for two weeks.",
+      "notes": "",
+      "words_used": [
+        "日本"
+      ]
+    },
+    {
+      "traditional": "我搬家以後，歡迎你來我家玩。",
+      "simplified": "我搬家以后，欢迎你来我家玩。",
+      "pinyin": "Wǒ bānjiā yǐhòu, huānyíng nǐ lái wǒ jiā wán.",
+      "english": "After I move, you're welcome to come visit my place.",
+      "notes": "",
+      "words_used": [
+        "搬家"
+      ]
+    }
+  ],
+  "audio_clips": [
+    {
+      "text": "nánqū",
+      "mimeType": "audio/mpeg",
+      "durationMs": 1440,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/na2nqu1.mp3"
+    },
+    {
+      "text": "lí",
+      "mimeType": "audio/mpeg",
+      "durationMs": 1056,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/li2.mp3"
+    },
+    {
+      "text": "yuǎn",
+      "mimeType": "audio/mpeg",
+      "durationMs": 1272,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/yua3n.mp3"
+    },
+    {
+      "text": "cóng",
+      "mimeType": "audio/mpeg",
+      "durationMs": 1248,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/co2ng.mp3"
+    },
+    {
+      "text": "dōngqū",
+      "mimeType": "audio/mpeg",
+      "durationMs": 1392,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/do1ngqu1.mp3"
+    },
+    {
+      "text": "chéngshì",
+      "mimeType": "audio/mpeg",
+      "durationMs": 1344,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/che2ngshi4.mp3"
+    },
+    {
+      "text": "fùjìn",
+      "mimeType": "audio/mpeg",
+      "durationMs": 1296,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/fu4ji4n.mp3"
+    },
+    {
+      "text": "nàlǐ",
+      "mimeType": "audio/mpeg",
+      "durationMs": 1344,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/na4li3.mp3"
+    },
+    {
+      "text": "jìn",
+      "mimeType": "audio/mpeg",
+      "durationMs": 1008,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/ji4n.mp3"
+    },
+    {
+      "text": "dào",
+      "mimeType": "audio/mpeg",
+      "durationMs": 864,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/da4o.mp3"
+    },
+    {
+      "text": "fēnzhōng",
+      "mimeType": "audio/mpeg",
+      "durationMs": 1464,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/fe1nzho1ng.mp3"
+    },
+    {
+      "text": "chāojíshìchǎng",
+      "mimeType": "audio/mpeg",
+      "durationMs": 2160,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/cha1oji2shi4cha3ng.mp3"
+    },
+    {
+      "text": "shèqū",
+      "mimeType": "audio/mpeg",
+      "durationMs": 1440,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/she4qu1.mp3"
+    },
+    {
+      "text": "yóuyǒngchí",
+      "mimeType": "audio/mpeg",
+      "durationMs": 1920,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/yo2uyo3ngchi2.mp3"
+    },
+    {
+      "text": "tiāntiān",
+      "mimeType": "audio/mpeg",
+      "durationMs": 1464,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/tia1ntia1n.mp3"
+    },
+    {
+      "text": "dìfang",
+      "mimeType": "audio/mpeg",
+      "durationMs": 1200,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/di4fang.mp3"
+    },
+    {
+      "text": "bānjiā",
+      "mimeType": "audio/mpeg",
+      "durationMs": 1368,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/ba1njia1.mp3"
+    },
+    {
+      "text": "bāndào",
+      "mimeType": "audio/mpeg",
+      "durationMs": 1224,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/ba1nda4o.mp3"
+    },
+    {
+      "text": "kāichē",
+      "mimeType": "audio/mpeg",
+      "durationMs": 1320,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/ka1iche1.mp3"
+    },
+    {
+      "text": "duōjiǔ",
+      "mimeType": "audio/mpeg",
+      "durationMs": 1488,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/duo1jiu3.mp3"
+    },
+    {
+      "text": "mǎicài",
+      "mimeType": "audio/mpeg",
+      "durationMs": 1320,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/ma3ica4i.mp3"
+    },
+    {
+      "text": "yóuyǒng",
+      "mimeType": "audio/mpeg",
+      "durationMs": 1416,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/yo2uyo3ng.mp3"
+    },
+    {
+      "text": "cóngdào",
+      "mimeType": "audio/mpeg",
+      "durationMs": 1968,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/co2ngda4o.mp3"
+    },
+    {
+      "text": "zǒulù",
+      "mimeType": "audio/mpeg",
+      "durationMs": 1248,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/zo3ulu4.mp3"
+    },
+    {
+      "text": "zhōngtóu",
+      "mimeType": "audio/mpeg",
+      "durationMs": 1440,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/zho1ngto2u.mp3"
+    },
+    {
+      "text": "rìběn",
+      "mimeType": "audio/mpeg",
+      "durationMs": 1488,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/ri4be3n.mp3"
+    },
+    {
+      "text": "píngguǒ",
+      "mimeType": "audio/mpeg",
+      "durationMs": 1512,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/pi2ngguo3.mp3"
+    },
+    {
+      "text": "tīngshuōnǐxiàgeyuèbānjiā",
+      "mimeType": "audio/mpeg",
+      "durationMs": 4296,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/ti1ngshuo1ni3xia4geyue4ba1njia1.mp3"
+    },
+    {
+      "text": "wǒxiànzàizhùzàinánqūlígōngsītàiyuǎnle",
+      "mimeType": "audio/mpeg",
+      "durationMs": 6192,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/wo3xia4nza4izhu4za4ina2nqu1li2go1ngsi1ta4iyua3nle.mp3"
+    },
+    {
+      "text": "nǐyàobāndàonǎlǐ",
+      "mimeType": "audio/mpeg",
+      "durationMs": 2880,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/ni3ya4oba1nda4ona3li3.mp3"
+    },
+    {
+      "text": "wǒyàocóngnánqūbāndàodōngqūchéngshìgōngyuánfùjìn",
+      "mimeType": "audio/mpeg",
+      "durationMs": 6984,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/wo3ya4oco2ngna2nqu1ba1nda4odo1ngqu1che2ngshi4go1ngyua2nfu4ji4n.mp3"
+    },
+    {
+      "text": "nàlǐlígōngsībǐjiàojìn",
+      "mimeType": "audio/mpeg",
+      "durationMs": 3648,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/na4li3li2go1ngsi1bi3jia4oji4n.mp3"
+    },
+    {
+      "text": "cóngnàlǐdàogōngsīnǐkāichēyàokāiduōjiǔ",
+      "mimeType": "audio/mpeg",
+      "durationMs": 5904,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/co2ngna4li3da4ogo1ngsi1ni3ka1iche1ya4oka1iduo1jiu3.mp3"
+    },
+    {
+      "text": "kāichēzhǐyàoshíwǔfēnzhōng",
+      "mimeType": "audio/mpeg",
+      "durationMs": 4128,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/ka1iche1zhi3ya4oshi2wu3fe1nzho1ng.mp3"
+    },
+    {
+      "text": "nàlǐfùjìnyǒuliǎngjiāchāojíshìchǎngmǎicàihěnfāngbiàn",
+      "mimeType": "audio/mpeg",
+      "durationMs": 8136,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/na4li3fu4ji4nyo3ulia3ngjia1cha1oji2shi4cha3ngma3ica4ihe3nfa1ngbia4n.mp3"
+    },
+    {
+      "text": "nàgeshèqūyǒuyígehěndàdeyóuyǒngchí",
+      "mimeType": "audio/mpeg",
+      "durationMs": 6216,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/na4geshe4qu1yo3uyi2gehe3nda4deyo2uyo3ngchi2.mp3"
+    },
+    {
+      "text": "wángxiānshengàiyóuyǒngtātiāntiāndōuqùyóuyǒng",
+      "mimeType": "audio/mpeg",
+      "durationMs": 7032,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/wa2ngxia1nshenga4iyo2uyo3ngta1tia1ntia1ndo1uqu4yo2uyo3ng.mp3"
+    },
+    {
+      "text": "wǒxiànzàizhùdedìfanglíxuéxiàohěnyuǎn",
+      "mimeType": "audio/mpeg",
+      "durationMs": 6168,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/wo3xia4nza4izhu4dedi4fangli2xue2xia4ohe3nyua3n.mp3"
+    },
+    {
+      "text": "nǐjiālíxuéxiàoyuǎnbuyuǎn",
+      "mimeType": "audio/mpeg",
+      "durationMs": 4416,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/ni3jia1li2xue2xia4oyua3nbuyua3n.mp3"
+    },
+    {
+      "text": "cóngwǒjiādàochāojíshìchǎngzǒulùzhǐyàoshífēnzhōng",
+      "mimeType": "audio/mpeg",
+      "durationMs": 8016,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/co2ngwo3jia1da4ocha1oji2shi4cha3ngzo3ulu4zhi3ya4oshi2fe1nzho1ng.mp3"
+    },
+    {
+      "text": "línxiǎojiěměitiānpǎobùpǎoyígezhōngtóu",
+      "mimeType": "audio/mpeg",
+      "durationMs": 5520,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/li2nxia3ojie3me3itia1npa3obu4pa3oyi2gezho1ngto2u.mp3"
+    },
+    {
+      "text": "jiāwénměitiānzǒulùqùxuéxiàoyàozǒubàngezhōngtóu",
+      "mimeType": "audio/mpeg",
+      "durationMs": 7008,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/jia1we2nme3itia1nzo3ulu4qu4xue2xia4oya4ozo3uba4ngezho1ngto2u.mp3"
+    },
+    {
+      "text": "liúxiǎojiěgěiwǒdepíngguǒhěnhǎochī",
+      "mimeType": "audio/mpeg",
+      "durationMs": 4728,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/liu2xia3ojie3ge3iwo3depi2ngguo3he3nha3ochi1.mp3"
+    },
+    {
+      "text": "míngwénxiǎngqùrìběnwánliǎnggexīngqī",
+      "mimeType": "audio/mpeg",
+      "durationMs": 5592,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/mi2ngwe2nxia3ngqu4ri4be3nwa2nlia3nggexi1ngqi1.mp3"
+    },
+    {
+      "text": "wǒbānjiāyǐhòuhuānyíngnǐláiwǒjiāwán",
+      "mimeType": "audio/mpeg",
+      "durationMs": 5688,
+      "model": "gemini-3.8-flash-tts",
+      "voice": "Zephyr",
+      "url": "collections/audio/wo3ba1njia1yi3ho4uhua1nyi2ngni3la2iwo3jia1wa2n.mp3"
+    }
+  ]
+}

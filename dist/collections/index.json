@@ -103,5 +103,12 @@
     "notes": "What do you think about this coat?",
     "wordCount": 32,
     "sentenceCount": 17
+  },
+  {
+    "file": "collection-chapter-16.json",
+    "name": "Chapter 16",
+    "notes": "We are moving next month",
+    "wordCount": 27,
+    "sentenceCount": 18
   }
 ]
